@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#071f3f"/><stop offset="1" stop-color="#123e73"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <path d="M700 0h500v630H570z" fill="#d71920" opacity=".96"/>
+  <path d="M750 0h80L610 630h-80zM945 0h35L760 630h-35z" fill="#fff" opacity=".13"/>
+  <g transform="translate(78 105)">
+    <text x="0" y="70" fill="#fff" font-family="Arial Narrow, Arial, sans-serif" font-size="68" font-weight="900" font-style="italic">F.M. TRANSPORTES</text>
+    <text x="0" y="118" fill="#d7dee8" font-family="Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="8">DE VEÍCULOS</text>
+    <rect x="0" y="145" width="120" height="7" fill="#d71920"/>
+    <text x="0" y="260" fill="#fff" font-family="Arial Narrow, Arial, sans-serif" font-size="60" font-weight="900" font-style="italic">SEU VEÍCULO EM BOAS MÃOS.</text>
+    <text x="0" y="320" fill="#d7dee8" font-family="Arial, sans-serif" font-size="28">Transporte especializado em todo o Brasil.</text>
+  </g>
+</svg>

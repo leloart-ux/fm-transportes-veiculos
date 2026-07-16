@@ -1,0 +1,11 @@
+{
+  "name": "F.M. Transportes de Veículos",
+  "short_name": "F.M. Transportes",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f5f2",
+  "theme_color": "#071f3f",
+  "icons": [
+    { "src": "assets/icons/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

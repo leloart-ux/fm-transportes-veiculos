@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 158" role="img" aria-labelledby="title desc">
+  <title id="title">F.M. Transportes de Veículos</title>
+  <desc id="desc">Assinatura institucional branca e vermelha.</desc>
+  <g transform="translate(8 15)">
+    <path fill="#ffffff" d="M2 8h144l-15 27H59l-12 22h72l-15 27H33L10 126H-27L38 8z" transform="skewX(-12) translate(25 0)"/>
+    <path fill="#d71920" d="M118 8h30l-64 118H54z" transform="skewX(-12) translate(25 0)"/>
+    <path fill="#ffffff" d="M154 8h34l22 63 70-63h38l-67 118h-36l36-63-54 48h-24l-15-48-36 63h-36z" transform="skewX(-12) translate(10 0)"/>
+    <path fill="#d71920" d="M257 19h84l-10 18h-84zM246 42h66l-8 15h-66z" transform="skewX(-12) translate(25 0)" opacity=".96"/>
+  </g>
+  <g transform="translate(345 42)">
+    <text x="0" y="34" fill="#ffffff" font-family="Arial Narrow, Arial, sans-serif" font-size="39" font-weight="900" font-style="italic" letter-spacing="1">TRANSPORTES</text>
+    <rect x="1" y="46" width="202" height="4" rx="2" fill="#d71920"/>
+    <text x="1" y="76" fill="#c8d0dc" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="5">DE VEÍCULOS</text>
+  </g>
+</svg>
